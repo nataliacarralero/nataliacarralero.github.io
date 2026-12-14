@@ -49,6 +49,25 @@ body {
   background: rgba(125, 32, 53, 0.06);
 }
 
+/* ── Draft button (inside abstract panel) ── */
+.draft-btn {
+  display: inline-block;
+  font-family: monospace;
+  font-size: 9px;
+  font-style: normal;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #7D2035;
+  border: 1px solid rgba(125, 32, 53, 0.32);
+  padding: 5px 13px;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.draft-btn:hover {
+  background: rgba(125, 32, 53, 0.06);
+}
+
 /* ── Abstract panel ── */
 .abstract-panel {
   margin-top: 14px;
